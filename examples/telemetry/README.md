@@ -602,10 +602,10 @@ span_processor = BatchSpanProcessor(
 
 ## Learn More
 
-- **[Semantic Layer](../../playground/telemetry/SEMANTIC_LAYER.md)** - AI conventions and constants
-- **[How Telemetry Works](../../playground/telemetry/HOW_TELEMETRY_WORKS.md)** - Technical architecture
-- **[SDK Usage Guide](../../playground/telemetry/SDK_USAGE_GUIDE.md)** - Complete developer guide
-- **[WP4 Auto-Instrumentation](../../playground/telemetry/WP4_AUTO_INSTRUMENTATION.md)** - Implementation details
+- **[OTel GenAI Semantic Conventions](https://docs.rhesis.ai/guides/telemetry-configuration/genai-conventions)** - How `gen_ai.*` spans and attributes map to Rhesis
+- **[Configuring Telemetry](https://docs.rhesis.ai/guides/telemetry-configuration)** - Choosing a mode and how telemetry flows
+- **[Decorators](https://docs.rhesis.ai/guides/telemetry-configuration/decorators)** - Tracing your own functions with `@observe` and `@endpoint`
+- **[Auto-Instrumentation](https://docs.rhesis.ai/guides/telemetry-configuration/auto-instrumentation)** - Supported frameworks and setup
 
 ## Support
 
